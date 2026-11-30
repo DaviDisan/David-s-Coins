@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The coin market | David's Coins &amp; Collectibles</title>
+  <meta name="description" content="Rare coin market size and growth, record coin prices, who buys coins, and my own customer survey results.">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="assets/img/logo-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css?v=9">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="promo-bar" role="note"><div class="container"><strong>FREE SHIPPING</strong> on orders over $100</div></div>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="David's Coins &amp; Collectibles, home">
+        <img src="assets/img/logo-mark.svg" width="48" height="48" alt="">
+        <span class="brand-text">
+          <span class="brand-name">David's Coins</span>
+          <span class="brand-sub">&amp; Collectibles</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm header-inquire" type="button" data-inquire="General question">Inquire</button>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="inventory.html">Inventory</a></li>
+          <li><a href="sell.html">Sell to Me</a></li>
+          <li><a href="appraisals.html">Appraisals</a></li>
+          <li><a href="prices.html">Spot Prices</a></li>
+          <li><a href="supplies.html">Supplies</a></li>
+          <li><a href="industry.html" aria-current="page">Industry</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="ticker" aria-label="Live precious metal spot prices">
+      <div class="container ticker-inner">
+        <span class="ticker-label"><span class="live-dot" aria-hidden="true"></span>Spot</span>
+        <ul class="ticker-list" data-ticker>
+          <li data-metal="XAU"><span class="m">Gold</span> <span class="p">&mdash;</span> <span class="c"></span></li>
+          <li data-metal="XAG"><span class="m">Silver</span> <span class="p">&mdash;</span> <span class="c"></span></li>
+          <li data-metal="XPT"><span class="m">Platinum</span> <span class="p">&mdash;</span> <span class="c"></span></li>
+          <li data-metal="XPD"><span class="m">Palladium</span> <span class="p">&mdash;</span> <span class="c"></span></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" id="industry">
+      <div class="container">
+        <div class="page-head">
+          <h1 class="page-title">The coin market</h1>
+          <p>Where the rare coin market is heading, who buys coins, and what my own customers told me they want.</p>
+        </div>
+
+        <!-- Market size -->
+        <div class="chart-block">
+          <h2>The rare coin market keeps growing</h2>
+          <div class="chart-wrap tall"><canvas id="chart-market" role="img" aria-label="Line chart of rare coin market size: 3.8 billion dollars in 2019, 4.4 in 2021, 4.8 in 2023, 5.2 in 2025, forecast 5.48 in 2026 and 6.34 in 2029"></canvas></div>
+          <p class="chart-note">Market size estimates depend on how "coin collecting" is defined. Broader estimates that include bullion put the global market around $20.9B in 2024, growing about 8.6% a year to $47.5B by 2035.</p>
+          <p class="source-line">Source: Marketintelo, Rare Coin Market Research Report (2019&ndash;2025 actuals; 2026&ndash;2029 forecast, 5.4% CAGR). Broader estimate: Transparency Market Research (2024 base year, 2035 forecast).</p>
+        </div>
+
+        <!-- Record prices -->
+        <div class="chart-grid">
+          <div class="chart-block">
+            <h2>Record price for a single coin</h2>
+            <div class="chart-wrap"><canvas id="chart-records" role="img" aria-label="Bar chart of the record auction price for a single coin: 4.14 million dollars in 1999, 7.59 million in 2002, 10.02 million in 2013, 18.87 million in 2021"></canvas></div>
+            <p class="callout">The record coin price grew about <strong>4.5&times;</strong> from 1999 to 2021.</p>
+            <p class="chart-note">1999: 1804 Draped Bust dollar PR68. 2002: 1933 Saint-Gaudens Double Eagle. 2013: 1794 Flowing Hair dollar SP66, the first coin over $10M at auction. 2021: 1933 Double Eagle, Sotheby's New York, the current auction record. The 1794 dollar later sold privately for $12M in 2022.</p>
+            <p class="source-line">Sources: Greysheet (1999); Sotheby's/Stack's (2002); Stack's Bowers (2013); Guinness World Records (2021, June 2021 sale); PCGS / GreatCollections (2022 private sale).</p>
+          </div>
+          <div class="chart-block">
+            <h2>Other multi-million-dollar coins</h2>
+            <div class="chart-wrap"><canvas id="chart-sales" role="img" aria-label="Horizontal bar chart of multi-million-dollar coin sales: 1933 Double Eagle 18.9 million, 1794 Flowing Hair dollar 12 million private, 1787 Brasher Doubloon 9.36 million, 1804 dollar 7.68 million, 1794 Flowing Hair MS66+ 6.6 million"></canvas></div>
+            <p class="source-line">Source: Wikipedia, "List of most expensive coins," and the auction houses cited there (Sotheby's 2021; private sale 2022; Heritage 2021; Stack's Bowers 2021).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="customers">
+      <div class="container">
+        <div class="page-head">
+          <h2>Who I serve</h2>
+          <p>My two target customers want different things, and the site is built to give each of them what they need.</p>
+        </div>
+        <div class="persona-grid">
+          <article class="persona">
+            <p class="persona-tag">Customer 1</p>
+            <h3>Experienced collectors, 55+</h3>
+            <p>Long-time collectors who know grading and expect proof before they buy.</p>
+            <ul>
+              <li>The average <em>Numismatic News</em> reader is <strong>63.2</strong> years old (median 59.5), up from about 50 in the late 1970s. Readers are <strong>96% men</strong>.</li>
+              <li>Men spend far more on collectibles than women: <strong>$6,560 vs. $1,660</strong> on average.</li>
+              <li>When they sell, <strong>39%</strong> go to coin shops and <strong>32%</strong> go to coin shows.</li>
+            </ul>
+            <p class="wants"><strong>What they want from me:</strong> real authentication, accurate grades, fair prices, no scams.</p>
+            <div class="chart-wrap small"><canvas id="chart-age" role="img" aria-label="Bar chart: average Numismatic News reader age rose from about 50 in the late 1970s to 63.2 today"></canvas></div>
+            <p class="source-line">Sources: Numismatic News reader survey (age, gender, where they sell); MagnifyMoney/Qualtrics survey of 1,537 U.S. adults, 2022 (spending).</p>
+          </article>
+          <article class="persona">
+            <p class="persona-tag">Customer 2</p>
+            <h3>Young adults (18&ndash;30) looking to invest</h3>
+            <p>New to coins, drawn to the history and to owning a real asset, and doing their research online.</p>
+            <ul>
+              <li><strong>80%</strong> of 16&ndash;25-year-olds put part of their income toward investing.</li>
+              <li><strong>68%</strong> of millennial and Gen Z crypto or meme-stock owners are considering precious metals to lower their risk.</li>
+              <li>Gen Z bases investing decisions on trending online topics (<strong>42%</strong>) and social media (<strong>38%</strong>).</li>
+              <li>Coin collecting is drawing a younger crowd interested in the history and in holding a real asset.</li>
+              <li><strong>83%</strong> of collectors think their collection will pay off.</li>
+            </ul>
+            <p class="wants"><strong>What they want from me:</strong> affordable entry coins ($20&ndash;$60), melt value shown upfront (a silver floor means less risk), and learning tools.</p>
+            <div class="chart-wrap small"><canvas id="chart-genz" role="img" aria-label="Bar chart of Royal Mint findings: 80 percent invest part of income, 68 percent considering precious metals, 42 percent use online trends, 38 percent use social media"></canvas></div>
+            <p class="source-line">Sources: Royal Mint 2022 Gen Z Investment Report (80%, 68%, 42%, 38%); SD Bullion / Stacker, 2024 (younger collectors); MagnifyMoney/Qualtrics, 2022 (83%).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="survey">
+      <div class="container">
+        <div class="page-head">
+          <h2>My survey results</h2>
+          <p>I ran my own customer survey to find out what buyers worry about and what earns their trust. These results shaped how the site works.</p>
+        </div>
+
+        <div class="stat-row">
+          <div class="stat-tile"><strong>97%</strong><span>correctly identified that I sell collectible coins (38 of 39), so the branding is clear.</span></div>
+          <div class="stat-tile"><strong>8 / 10</strong><span>median trust boost from measured weight and close-up photos. 64% rated it 7 or higher (mean 6.7).</span></div>
+          <div class="stat-tile"><strong>49%</strong><span>said yes or maybe to ordering this week after seeing a single post.</span></div>
+        </div>
+
+        <div class="chart-grid">
+          <div class="chart-block">
+            <h3>What worries you most when buying coins online?</h3>
+            <div class="chart-wrap"><canvas id="chart-s1" role="img" aria-label="Horizontal bar chart: getting a fake coin 13 people, high fees or shipping costs 11, overpaying 8, nothing worries me 6, lost or damaged in shipping 1"></canvas></div>
+            <p class="callout">The top two worries are exactly what I built for: <strong>fakes</strong> &rarr; weighed and inspected coins with a money-back guarantee; <strong>fees and shipping</strong> &rarr; FREE shipping over $100; <strong>overpaying</strong> &rarr; recent sold prices and melt value on every listing.</p>
+            <p class="source-line">Source: David's Coins &amp; Collectibles customer survey, Google Forms, Nov 19, 2026, n = 39.</p>
+          </div>
+          <div class="chart-block">
+            <h3>How much do measured weight and close-up photos increase your trust?</h3>
+            <div class="chart-wrap"><canvas id="chart-s2" role="img" aria-label="Column chart of trust ratings from 1 to 10: rating 1 two people, 2 three, 3 two, 4 one, 5 two, 6 four, 7 five, 8 ten, 9 six, 10 four"></canvas></div>
+            <p class="callout"><strong>Median 8 / 10.</strong> 64% rated it 7 or higher.</p>
+            <p class="source-line">Source: David's Coins &amp; Collectibles customer survey, Google Forms, Nov 19, 2026, n = 39.</p>
+          </div>
+          <div class="chart-block">
+            <h3>Who is this business mainly for?</h3>
+            <div class="chart-wrap"><canvas id="chart-s3" role="img" aria-label="Donut chart: new or younger collectors 11, experienced collectors 11, people investing in gold and silver 10, not sure 7"></canvas></div>
+            <p class="callout">Respondents split almost evenly between my two target customers: experienced collectors, and new or younger buyers and investors.</p>
+            <p class="source-line">Source: David's Coins &amp; Collectibles customer survey, Google Forms, Nov 19, 2026, n = 39.</p>
+          </div>
+          <div class="chart-block">
+            <h3>Most you'd spend on one coin</h3>
+            <div class="chart-wrap"><canvas id="chart-s4" role="img" aria-label="Bar chart: I don't buy coins 18, under 20 dollars 8, 20 to 99 dollars 2, 100 to 299 dollars 5, 300 or more 6"></canvas></div>
+            <p class="callout">Of the 21 people who buy coins, <strong>11 (52%)</strong> spend $100 or more on one coin, which is why free shipping starts at $100.</p>
+            <p class="source-line">Source: David's Coins &amp; Collectibles customer survey, Google Forms, Nov 19, 2026, n = 39.</p>
+          </div>
+          <div class="chart-block">
+            <h3>Would you order this week after seeing this post?</h3>
+            <div class="chart-wrap"><canvas id="chart-s5" role="img" aria-label="Donut chart: yes 8, maybe 11, no 20"></canvas></div>
+            <p class="callout"><strong>49%</strong> said yes or maybe after seeing a single post.</p>
+            <p class="source-line">Source: David's Coins &amp; Collectibles customer survey, Google Forms, Nov 19, 2026, n = 39.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="why-online">
+      <div class="container prose-grid">
+        <div class="prose">
+          <h2>Why online</h2>
+          <p>This website is my main sales channel, and it fits both of my customers.</p>
+          <p><strong>Young investors</strong> already find and research purchases online: Gen Z bases investing decisions on trending online topics (42%) and social media (38%).</p>
+          <p><strong>Older collectors</strong> get the same proof online that they'd normally only get by seeing a coin in person at a shop or show: the measured weight, close-up photos of both sides, and recent sold prices for that exact coin.</p>
+          <p class="source-line">Source: Royal Mint 2022 Gen Z Investment Report.</p>
+        </div>
+        <aside class="side-note dark">
+          <h3>FREE shipping over $100</h3>
+          <p>Every order over $100 ships free by USPS Ground Advantage with tracking, usually within 1 business day.</p>
+          <a class="text-link" href="inventory.html">Browse the inventory</a>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-name">David's Coins &amp; Collectibles</p>
+      <nav class="footer-nav" aria-label="Footer">
+          <a href="inventory.html">Inventory</a>
+          <a href="sell.html">Sell to Me</a>
+          <a href="appraisals.html">Appraisals</a>
+          <a href="prices.html">Spot Prices</a>
+          <a href="supplies.html">Supplies</a>
+          <a href="industry.html">Industry</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="guarantee.html">Guarantee</a>
+      </nav>
+      <p class="footer-meta">Katy, Texas. <a data-biz="email" href="mailto:daviddisanto52@gmail.com">daviddisanto52@gmail.com</a><span data-biz-row="phone">, <a data-biz="phone" href="tel:">Phone</a></span></p>
+      <p class="footer-meta">&copy; <span data-year></span> David DiSanto. Spot prices are for reference only.</p>
+    </div>
+  </footer>
+
+
+  <dialog class="inquiry" data-inquiry aria-labelledby="inq-title">
+    <form class="contact-form inquiry-form" data-contact data-quick novalidate>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="viewer-close" type="button" data-inquiry-close aria-label="Close">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h3 id="inq-title" data-inq-title>Ask about a coin</h3>
+      <input type="hidden" name="topic" value="General question">
+      <input type="hidden" name="item" value="">
+      <div class="field">
+        <label for="qi-name">Name <span aria-hidden="true">*</span></label>
+        <input id="qi-name" name="name" type="text" autocomplete="name" required aria-describedby="qi-name-err">
+        <p class="err" id="qi-name-err"></p>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="qi-email">Email <span aria-hidden="true">*</span></label>
+          <input id="qi-email" name="email" type="email" autocomplete="email" required aria-describedby="qi-email-err">
+          <p class="err" id="qi-email-err"></p>
+        </div>
+        <div class="field">
+          <label for="qi-phone">Phone</label>
+          <input id="qi-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+      </div>
+      <div class="field">
+        <label for="qi-msg">Message</label>
+        <textarea id="qi-msg" name="message" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Send</button>
+    </form>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+
+  <script src="assets/js/main.js?v=9" defer></script>
+  <script src="assets/js/industry.js?v=9" defer></script>
+</body>
+</html>

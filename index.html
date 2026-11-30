@@ -10,12 +10,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=7">
+  <link rel="stylesheet" href="assets/css/styles.css?v=9">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
+    <div class="promo-bar" role="note"><div class="container"><strong>FREE SHIPPING</strong> on orders over $100</div></div>
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="David's Coins &amp; Collectibles, home">
         <img src="assets/img/logo-mark.svg" width="48" height="48" alt="">
@@ -39,6 +40,7 @@
           <li><a href="appraisals.html">Appraisals</a></li>
           <li><a href="prices.html">Spot Prices</a></li>
           <li><a href="supplies.html">Supplies</a></li>
+          <li><a href="industry.html">Industry</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -68,6 +70,7 @@
             <a href="inventory.html" class="btn btn-primary">Browse the inventory</a>
             <a href="sell.html" class="text-link">Selling coins? Start here</a>
           </div>
+          <p class="promo-callout"><strong>FREE SHIPPING</strong> on orders over $100</p>
         </div>
         <figure class="hero-figure">
           <img src="assets/img/photos/img_7990.jpg?v=3" alt="2016-W Proof Silver Eagle in an NGC PF70 holder" width="960" height="1200">
@@ -99,13 +102,13 @@
             <span class="badge">90% Silver</span>
             <h3>1921 Peace Silver Dollar</h3>
             <p>First year of issue · High relief · Encapsulated</p>
-            <p class="price-tag">$325</p>
+            <p class="price-tag">$255</p>
           </article>
           <article class="coin-card" data-cat="eagles" data-front="img_7990" data-back="img_7991">
             <span class="badge">NGC PF70</span>
             <h3>2016-W Proof Silver Eagle</h3>
             <p>Ultra Cameo · Lettered Edge · 30th Anniversary</p>
-            <p class="price-tag">$139</p>
+            <p class="price-tag">$125</p>
           </article>
         </div>
       </div>
@@ -132,6 +135,7 @@
           <a href="appraisals.html">Appraisals</a>
           <a href="prices.html">Spot Prices</a>
           <a href="supplies.html">Supplies</a>
+          <a href="industry.html">Industry</a>
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
           <a href="guarantee.html">Guarantee</a>
@@ -153,6 +157,7 @@
         <h3 id="viewer-title" data-viewer-title></h3>
         <p data-viewer-desc></p>
         <p class="viewer-price" data-viewer-price></p>
+        <div class="market" data-market></div>
         <div class="seg" role="group" aria-label="Side">
           <button data-side="front" aria-pressed="true">Front</button>
           <button data-side="back" aria-pressed="false">Back</button>
@@ -195,6 +200,9 @@
     </form>
   </dialog>
 
-  <script src="assets/js/main.js?v=8" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js" defer></script>
+  <script src="assets/js/market.js?v=9" defer></script>
+  <script src="assets/js/main.js?v=9" defer></script>
+
 </body>
 </html>
